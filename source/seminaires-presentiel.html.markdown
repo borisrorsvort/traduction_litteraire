@@ -5,7 +5,7 @@ illu: "none"
 
 ![Collège de seneffe](illus/college-seneffe-big.jpg)
 
-Le CETL organise régulièrement des ateliers, séminaires et stages ciblés sur la traduction littéraire et dirigés par des professionnels, praticiens et universitaires.
+Le CETL (Centre européen de traduction littéraire) organise régulièrement des ateliers, séminaires et stages ciblés sur la traduction littéraire et dirigés par des professionnels, praticiens et universitaires.
 
 Lieu : Les sessions sont organisées au château de Seneffe, résidence comprenant une très confortable infrastructure hôtelière.
 

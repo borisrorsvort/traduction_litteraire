@@ -3,33 +3,46 @@ categories:
     items:
       - label: Atlas
         href: http://www.atlas-citl.org/blog/
+        description: "Blog d’ATLAS, l’Association pour la promotion de la traduction littéraire."
       - label: ATLF - Association des traducteurs littéraires de France
         href: https://www.atlf.org/blog/
+        description: "Association des traducteurs littéraires de France (ATLF) : défense et promotion du métier de traducteur littéraire. Plusieurs traducteurs invités par le CETL y sont référencés."
       - label: CEATL
         href: http://www.ceatl.eu/
+        description: "Conseil européen des associations de traducteurs littéraires (CEATL) : fédération européenne d’associations de traducteurs littéraires, dont la directrice du CETL est membre fondatrice."
       - label: ETL - CNL
         href: http://www.etl-cnl.fr/
+        description: "École des traducteurs littéraires (ETL) liée au Centre national du livre (CNL) : une autre formation à la traduction littéraire."
       - label: ISTI - Institut supérieur de Traducteurs et Interprètes
         href: https://ti.ulb.ac.be/
+        description: "Institut supérieur de traducteurs et interprètes (ISTI), à l’Université libre de Bruxelles (ULB) : l’établissement où enseigne la directrice du CETL."
       - label: ETL - Asfored
         href: https://asfored.org/etl
+        description: "École des traducteurs littéraires (ETL) proposée par l’Asfored : une autre formation à la traduction littéraire."
   - label: Presse
     items:
       - label: Dossier de Presse Petra
         href: "/uploads/dossier-presse-PETRA.pdf"
+        description: "Dossier de presse (PDF) de la Plateforme européenne pour la traduction littéraire (PETRA), un projet européen dont le CETL est partenaire associé."
       - label: Les traducteurs, ces écrivains de l’ombre (La Libre Belgique)
         href: "http://www.lalibre.be/archive/les-traducteurs-ces-ecrivains-de-l-ombre-51b8c373e4b0de6db9bd3c95"
+        description: "Article de presse de La Libre Belgique sur le métier de traducteur littéraire."
   - label: Revue — Éditions
     items:
       - label: La revue européenne des traducteurs littéraires
         href: "https://news.unil.ch/display/1557757207102"
+        description: "Présentation de Contrepoint, revue européenne des traducteurs littéraires (Université de Lausanne)."
       - label: Contrepoint, un nouveau magazine sur la traduction et ceux qui la font
         href: "https://www.actualitte.com/article/monde-edition/contrepoint-un-nouveau-magazine-sur-la-traduction-et-ceux-qui-la-font/94739"
+        description: "Article d’ActuaLitté présentant Contrepoint, un magazine sur la traduction et ceux qui la font."
       - label: Equivalences — Revue de traduction et de traductologie
         href: https://trad-equivalences.org
+        description: "Revue de traduction et de traductologie."
       - label: Édition du hazard
         href: https://www.trad-editionsduhazard.org
+        description: "Site des Éditions du hazard, consacrées à la traduction."
   - label: Autre
     items:
       - label: Edith Soonckindt
         href: https://soonckindt.com
+        description: "Site personnel d’Edith Soonckindt."

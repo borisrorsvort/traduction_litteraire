@@ -7,7 +7,10 @@ title: Liens
     <p><%= cat.label %></p>
     <ul>
       <% cat.items.each do |item| %>
-        <li><%= link_to item.label, item.href %></li>
+        <li>
+          <%= link_to item.label, item.href %>
+          <% if item.description %><br><small class="link-description"><%= item.description %></small><% end %>
+        </li>
       <% end %>
     </ul>
   <% end %>

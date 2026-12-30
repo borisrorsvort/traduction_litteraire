@@ -24,9 +24,9 @@ _Mère de deux enfants (une fille médecin, un fils psychologue)_
 
 - **Fondatrice et directrice** du _Collège européen des Traducteurs littéraires de Seneffe_ (depuis juin 1996).Website&nbsp;: www.ctls.be
 
-* **Membre fondateur du CEATL** (_Conseil européen des associations de traducteurs littéraire_) et représentante de la Belgique francophone au sein de cette association de 28 membres européens.
+* **Membre fondateur du CEATL** (_Conseil européen des associations de traducteurs littéraires_) et représentante de la Belgique francophone au sein de cette association de 28 membres européens.
 
-- **Fondatrice et coordinatrice** du D.E.S.S. en _traduction littéraire_ à l’ISTI (depuis 2000), actuellement _Master pro_ en traduction littéraire.
+- **Fondatrice et coordinatrice** du D.E.S.S. (diplôme d’études supérieures spécialisées) en _traduction littéraire_ à l’ISTI (depuis 2000), actuellement _Master pro_ en traduction littéraire.
 
 * **Fondatrice et présidente** de l’_Association des Traducteurs littéraires de Belgique_ (A.T.L.B.) (depuis 2011)
 

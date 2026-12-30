@@ -9,7 +9,7 @@ title: Mémoires et soutenances
 
 2.  Pour la rédaction du mémoire vous disposez de trois années. Au-delà de ce délai, un supplément de 500 euros sera exigé par année de dépassement.
 
-3.  Vous devrez impérativement travailler sous la houlette d’un directeur de mémoire, qui sera un traducteur littéraire professionnel reconnu, de préférence enseignant au CETL. Vous pourrez choisir vous-même votre patron de mémoire, mais ce choix devra être avalisé par la direction du CETL.
+3.  Vous devrez impérativement travailler sous la houlette d’un directeur de mémoire, qui sera un traducteur littéraire professionnel reconnu, de préférence enseignant au CETL (Centre européen de traduction littéraire). Vous pourrez choisir vous-même votre patron de mémoire, mais ce choix devra être avalisé par la direction du CETL.
 
 4.  Pour réussir le mémoire, il faut obtenir au moins 14/20. Pour que le travail soit publiable, il faut obtenir au moins 17/20. Si vous n’avez pas 17&nbsp;: vous pourrez revoir et améliorer votre traduction en suivant les consignes du jury.
     Dans ce cas, l’alternative est donc&nbsp;:
@@ -184,7 +184,7 @@ Les Cavaliers, Joseph Kessel (pages 13 à 88)
 
 Directrice de mémoire&nbsp;: Tijana Popovic
 
-Soutenance à l’ISTI, Bruxelles
+Soutenance à l’ISTI (Institut supérieur de traducteurs et interprètes), Bruxelles
 
 Note obtenue&nbsp;: **95/100**
 

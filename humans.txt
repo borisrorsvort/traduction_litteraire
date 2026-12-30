@@ -9,7 +9,7 @@
     <Middleman Basis> -- <https://github.com/pzi/middleman-basis>
 
 /* SITE */
-    Last update: 2025-02-05
+    Last update: 2026-12-30
     Language: French
     Standards: CSS3, HTML5, JavaScript
     Components: Middleman, Jquery, Boostrap

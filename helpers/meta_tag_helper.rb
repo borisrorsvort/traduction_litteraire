@@ -13,4 +13,10 @@ module MetaTagHelper
   def meta_description
     current_page.data.meta_description || data.config.site.meta_description
   end
+
+  # Absolute canonical URL of the current page, built from the site root_url
+  def canonical_url
+    root = data.config.site.root_url.to_s.chomp('/')
+    root + current_page.url
+  end
 end

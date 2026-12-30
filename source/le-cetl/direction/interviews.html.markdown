@@ -2,6 +2,7 @@
 title: Interviews
 illu: "wuilmart"
 sidebar: "direction"
+meta_description: "Interview de Françoise Wuilmart, directrice du CETL : son parcours atypique vers la traduction littéraire et sa vision du métier de traductrice."
 ---
 
 ![alt]("/../../../images/interviews/traductiv.png)

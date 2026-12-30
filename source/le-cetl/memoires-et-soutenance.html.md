@@ -1,5 +1,6 @@
 ---
 title: Mémoires et soutenances
+meta_description: "Mémoire de fin d’études du CETL : consignes générales, conditions d’accès après le second niveau et déroulement de la soutenance."
 ---
 
 ## Présentation du mémoire et soutenance – Consignes générales.

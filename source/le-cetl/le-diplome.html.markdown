@@ -1,6 +1,7 @@
 ---
 title: Le diplôme
 illu: 'book-pen'
+meta_description: "Le diplôme du CETL : reconnaissance, valeur de lettre de recommandation auprès des éditeurs et conditions pour l’obtenir."
 ---
 
 ## Reconnaissance du diplôme décerné par le CETL

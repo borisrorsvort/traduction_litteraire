@@ -6,6 +6,7 @@ tags:
   - Articles de fond
 layout: articles
 id: 5
+meta_description: "Que signifie être fidèle en traduction littéraire ? Françoise Wuilmart explore la fidélité à travers des exemples concrets et le métalangage."
 ---
 
 _Publié dans_

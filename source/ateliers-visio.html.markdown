@@ -1,6 +1,7 @@
 ---
 title: Ateliers en visioconférence
 illu: "none"
+meta_description: "Ateliers de traduction littéraire en visioconférence : fonctionnement, droits d’inscription et programme des séances proposées par le CETL."
 ---
 
 ## Fonctionnement des ateliers à distance :

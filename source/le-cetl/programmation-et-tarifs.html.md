@@ -1,5 +1,6 @@
 ---
 title: Programmation et tarifs
+meta_description: "Programmation et tarifs de la formation du CETL : droits d’inscription par niveau, modalités de paiement et conditions applicables."
 ---
 
 (d’application à partir du 1 janvier 2018)

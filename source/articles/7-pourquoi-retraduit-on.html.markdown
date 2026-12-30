@@ -6,6 +6,7 @@ tags:
   - Articles de fond
 layout: articles
 id: 7
+meta_description: "Pourquoi retraduit-on ? Vieillissement des traductions et prise de sens, à travers trois traductions d’Effi Briest. Article de Françoise Wuilmart."
 ---
 
 ## Traduction et prise de sens…

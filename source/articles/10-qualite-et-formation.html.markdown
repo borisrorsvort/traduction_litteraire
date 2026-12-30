@@ -6,6 +6,7 @@ tags:
   - Articles de fond
 layout: articles
 id: 10
+meta_description: "Qualité et formation en traduction littéraire : discours de Françoise Wuilmart prononcé lors de la remise du Prix franco-arabe, Paris 2010."
 ---
 
 _Discours prononcé lors de la remise du Prix franco-arabe, Paris 2010_

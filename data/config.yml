@@ -1,6 +1,6 @@
 # Site wide settings
 site:
-  root_url: http://www.traduction-litteraire.com
+  root_url: https://www.traduction-litteraire.com
   title: CETL – Centre Européen de Traduction Littéraire
   title_suffix: CETL
   title_separator: " | "

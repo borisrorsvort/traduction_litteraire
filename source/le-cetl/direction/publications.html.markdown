@@ -2,6 +2,7 @@
 title: Publications
 illu: "wuilmart"
 sidebar: "direction"
+meta_description: "Publications de Françoise Wuilmart : articles de traductologie, directions d’ouvrages et actes de colloques sur la traduction littéraire."
 ---
 
 ## Articles de traductologie

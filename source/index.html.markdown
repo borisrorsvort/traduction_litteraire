@@ -1,8 +1,8 @@
 ---
   title: Formation à la traduction littéraire
   body_classes: home
-  meta_description:
   meta_keywords:
+  meta_description: "Le CETL propose une formation à distance, à la carte, à la traduction littéraire, dirigée par Françoise Wuilmart : exercices corrigés, ateliers et séminaires."
 ---
 
 ## La Formule CETL : unique pour les amateurs de traduction littéraire

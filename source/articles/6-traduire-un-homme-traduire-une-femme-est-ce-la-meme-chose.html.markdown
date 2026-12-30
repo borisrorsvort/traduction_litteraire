@@ -6,6 +6,7 @@ tags:
   - Articles de fond
 layout: articles
 id: 6
+meta_description: "Traduire un homme ou une femme, est-ce la même chose ? Analyse de Françoise Wuilmart sur le genre de l’auteur et du traducteur (Palimpsestes, 2009)."
 ---
 
 Publié dans la revue _Palimpsestes_, n° 22, Traduire le genre: femmes en traduction, Presses de la Sorbonne nouvelle, Paris, 2009.

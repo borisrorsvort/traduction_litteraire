@@ -6,6 +6,7 @@ tags:
   - Articles de fond
 layout: articles
 id: 11
+meta_description: "Les avatars du texte en traduction : article de Françoise Wuilmart à lire en ligne sur la plateforme Érudit (revue Mémoires du livre, 2017)."
 ---
 
 Lire l’article ici&nbsp;:

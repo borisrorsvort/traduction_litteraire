@@ -10,6 +10,6 @@ module PageTitleHelper
   end
 
   def render_page_title
-    current_page.data.title + title_separator + data.config.site.title_suffix
+    (current_page.data.seo_title || current_page.data.title) + title_separator + data.config.site.title_suffix
   end
 end

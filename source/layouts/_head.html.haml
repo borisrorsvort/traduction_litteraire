@@ -1,5 +1,5 @@
 !!! 5
-%html.no-js{lang: "en"}
+%html.no-js{lang: "fr"}
   %head
     %meta{charset: "utf-8"}
 
@@ -9,6 +9,15 @@
     %meta{name: "author", content: data.config.site.author}
 
     %meta{name: "DC.title", content: render_page_title}
+
+    -# Canonical URL & Open Graph
+    %link{rel: "canonical", href: canonical_url}
+    %meta{property: "og:title", content: render_page_title}
+    %meta{property: "og:description", content: meta_description}
+    %meta{property: "og:type", content: (current_page.data.layout == 'articles' && current_page.url.start_with?('/articles/') && current_page.data.date) ? 'article' : 'website'}
+    %meta{property: "og:url", content: canonical_url}
+    %meta{property: "og:locale", content: "fr_FR"}
+    %meta{property: "og:site_name", content: site_title}
 
     -# Standard viewport tag to set the viewport to the device's width,
     %meta{content: "width=device-width, initial-scale=1", name: "viewport"}

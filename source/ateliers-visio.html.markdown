@@ -128,7 +128,7 @@ _Samedi 24 février : première séance de deux heures : explication, conseils e
 _Samedi 2 mars (de 14h30 à 17h30)_
 
 Pendant de nombreuses années, les traducteurs d'édition se sont crus épargnés par les tentatives de faire traduire des machines. Cependant, les récents progrès technologiques, leur accessibilité ont fait vaciller leur certitude. Et si la machine venait à remplacer le traducteur humain ?
-Dans sa discussion, Peggy Rolland, traductrice de l'allemand et de l'anglais, actuelle secrétaire de l'ATLF, membre fondatrice du collectif En chair et en os en octobre 2023, proposera un retour sur les enjeux posés à la profession par l'arrivée des IA génératives dans le monde de l'édition et esquissera quelques pistes de lutte contre une évolution qui ne doit pas être inexorable.
+Dans sa discussion, Peggy Rolland, traductrice de l'allemand et de l'anglais, actuelle secrétaire de l'ATLF (Association des traducteurs littéraires de France), membre fondatrice du collectif En chair et en os en octobre 2023, proposera un retour sur les enjeux posés à la profession par l'arrivée des IA génératives dans le monde de l'édition et esquissera quelques pistes de lutte contre une évolution qui ne doit pas être inexorable.
 
 ---
 
@@ -159,7 +159,7 @@ _Samedi 13 avril (3 heures, de 10h à 13h)_
 
 Un des aspects les plus significatifs des changements dans la réflexion sur la traduction (depuis Meschonnic) est la prise en compte de l'ensemble du processus : conceptions de la littérature et de langue, profils des traducteurs, panthéons littéraires, liens texte-livre, émergence d'un statut. Mais, sauf à se contenter de constats sociologiques, il importe est placer ces phénomènes au sein même de l'acte de traduire.
 À l'aide d'exemples variés et pratiques, le plus souvent extrême-orientaux, on cherchera à comprendre tout ce qui intervient ou interfère, tout ce qui traduit quand on traduit, comment les choix mêmes de traduction découlent de ces contraintes. Pour aboutir à la question : qu'est-ce qu'on traduit quand on traduit.
-Patrick Maurus, professeur émérite de langue et littérature coréennes à l’INALCO, traducteur (environ 80 volumes, surtout chez Actes Sud), auteur dans le domaine de Shakespeare a mal aux dents, Essai sur le traduire, avec Marie Vrinat-Nikolov (INALCO), et Manuel pratique du traduire, avec Pauline Fournier (id.). Achève Les Agents de l’étranger, Eloge de l’altération.
+Patrick Maurus, professeur émérite de langue et littérature coréennes à l’INALCO (Institut national des langues et civilisations orientales), traducteur (environ 80 volumes, surtout chez Actes Sud), auteur dans le domaine de Shakespeare a mal aux dents, Essai sur le traduire, avec Marie Vrinat-Nikolov (INALCO), et Manuel pratique du traduire, avec Pauline Fournier (id.). Achève Les Agents de l’étranger, Eloge de l’altération.
 
 ---
 

@@ -2,7 +2,8 @@
 site:
   root_url: http://www.traduction-litteraire.com
   title: CETL – Centre Européen de Traduction Littéraire
-  title_separator: " &mdash; "
+  title_suffix: CETL
+  title_separator: " | "
   meta_description: Centre Européen de Traduction Littéraire. Avec le soutien de la Communauté française de Belgique, de la Commission communautaire française.
   meta_keywords:
     - traduction

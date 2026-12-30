@@ -2,4 +2,5 @@
   %aside.sidebar.hidden-xs.hidden-sm.col-md-3.col-lg-3{role: "complementary"}
     - illu = current_page.data.illu || 'durer'
     .thumbnail
-      %img{alt: illu, src: image_path("illus/#{illu}.jpg")}
+      - dims = {"durer" => [728, 939], "wuilmart" => [300, 385], "book-pen" => [800, 532], "college-seneffe" => [465, 308], "college-seneffe-big" => [1520, 1007], "soutenance-seneffe" => [400, 301]}[illu]
+    %img{{alt: illu, src: image_path("illus/#{illu}.jpg")}.merge(dims ? {width: dims[0], height: dims[1]} : {})}

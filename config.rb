@@ -16,7 +16,10 @@ page '/*.txt', layout: false
 
 # Use Search Engine Sitemap
 set :url_root, "https://www.traduction-litteraire.com"
-activate :search_engine_sitemap
+activate :search_engine_sitemap, exclude_if: ->(resource) {
+  # Fichier de vérification de la propriété Google (Search Console) : en ligne, hors sitemap
+  resource.path == 'googlee577593ae5e20ce3.html'
+}
 
 # --------------------------------------------------------------------------------------------------
 # Paths

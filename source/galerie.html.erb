@@ -1,0 +1,37 @@
+---
+title: Galerie photo
+illu: "none"
+---
+
+<p>Quelques images du CETL, du Collège de Seneffe et de ses ateliers. Cliquez sur une photo pour l’agrandir.</p>
+
+<% if data.gallery.photos.to_a.any? %>
+  <ul class="gallery" data-gallery>
+    <% data.gallery.photos.each_with_index do |photo, i| %>
+      <li class="gallery__item">
+        <a class="gallery__link" href="<%= image_path(photo.src) %>"
+           data-gallery-link
+           <% if photo.caption %>data-caption="<%= h photo.caption %>"<% end %>
+           <% if photo.credit %>data-credit="<%= h photo.credit %>"<% end %>>
+          <img class="gallery__img" src="<%= image_path(photo.src) %>" alt="<%= h photo.alt %>"
+               <% if photo.width && photo.height %>width="<%= photo.width %>" height="<%= photo.height %>"<% end %>
+               loading="<%= i < 2 ? 'eager' : 'lazy' %>" decoding="async">
+        </a>
+        <% if photo.caption %><p class="gallery__caption"><%= photo.caption %></p><% end %>
+      </li>
+    <% end %>
+  </ul>
+
+  <dialog class="lightbox" aria-label="Visionneuse photo" data-lightbox>
+    <figure class="lightbox__figure">
+      <img class="lightbox__img" alt="" data-lightbox-img>
+      <figcaption class="lightbox__caption" data-lightbox-caption></figcaption>
+    </figure>
+    <button type="button" class="lightbox__btn lightbox__btn--close" data-lightbox-close aria-label="Fermer">&times;</button>
+    <button type="button" class="lightbox__btn lightbox__btn--prev" data-lightbox-prev aria-label="Photo précédente">&#8249;</button>
+    <button type="button" class="lightbox__btn lightbox__btn--next" data-lightbox-next aria-label="Photo suivante">&#8250;</button>
+  </dialog>
+  <%= javascript_include_tag "gallery" %>
+<% else %>
+  <p>Aucune photo pour le moment.</p>
+<% end %>

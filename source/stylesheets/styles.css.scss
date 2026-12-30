@@ -323,3 +323,112 @@ blockquote {
     color: #7a7a7a;
   }
 }
+
+// Galerie photo (/galerie/)
+.gallery {
+  list-style: none;
+  margin: 25px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.gallery__item { margin: 0; }
+
+.gallery__link {
+  display: block;
+  overflow: hidden;
+  background: #eee;
+  aspect-ratio: 4 / 3;
+
+  &:focus-visible {
+    outline: 3px solid $link-color;
+    outline-offset: 2px;
+  }
+}
+
+.gallery__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .3s ease;
+}
+
+.gallery__link:hover .gallery__img,
+.gallery__link:focus-visible .gallery__img { transform: scale(1.04); }
+
+.gallery__caption {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.4em;
+  color: rgba(102, 100, 100, 1);
+}
+
+.lightbox-open { overflow: hidden; }
+
+.lightbox {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: 100vw;
+  height: 100vh;
+  color: #fff;
+
+  &::backdrop { background: rgba(20, 18, 14, .92); }
+  &:not([open]) { display: none; }
+  &[open] { display: flex; align-items: center; justify-content: center; }
+}
+
+.lightbox__figure {
+  margin: 0;
+  max-width: 92vw;
+  text-align: center;
+}
+
+.lightbox__img {
+  display: block;
+  max-width: 92vw;
+  max-height: 80vh;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.lightbox__caption {
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+.lightbox__btn {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .15);
+  color: #fff;
+  font-size: 32px;
+  line-height: 1;
+  cursor: pointer;
+
+  &:hover { background: rgba(255, 255, 255, .3); }
+  &:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+}
+
+.lightbox__btn--close { top: 16px; right: 16px; }
+.lightbox__btn--prev { left: 12px; top: 50%; margin-top: -24px; }
+.lightbox__btn--next { right: 12px; top: 50%; margin-top: -24px; }
+
+@media (max-width: 480px) {
+  .gallery { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .lightbox__btn--prev, .lightbox__btn--next { top: auto; bottom: 16px; margin-top: 0; }
+  .lightbox__btn--prev { left: 16px; }
+  .lightbox__btn--next { right: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery__img { transition: none; }
+}

@@ -6,6 +6,7 @@ tags:
   - Articles de fond
 layout: articles
 id: 1
+meta_description: "Préambule et exergue de la série d’articles de Françoise Wuilmart sur la traduction littéraire, publiés en revues spécialisées et actes de colloques."
 ---
 
 **Préambule**

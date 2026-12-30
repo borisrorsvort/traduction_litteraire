@@ -1,6 +1,7 @@
 ---
 title: Séminaires en présentiel
 illu: "none"
+meta_description: "Séminaires et stages de traduction littéraire au château de Seneffe (Belgique), pendant les vacances scolaires, avec des professionnels et universitaires."
 ---
 
 ![Collège de seneffe](illus/college-seneffe-big.jpg)

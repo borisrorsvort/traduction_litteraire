@@ -6,6 +6,7 @@ tags:
   - Articles de fond
 layout: articles
 id: 9
+meta_description: "La traduction littéraire enrichit la langue d’accueil : essai de Françoise Wuilmart sur l’hospitalité langagière et le rôle de la traduction en Europe."
 ---
 
 ou l’ «&nbsp;hospitalité langagière&nbsp;» bien conçue…

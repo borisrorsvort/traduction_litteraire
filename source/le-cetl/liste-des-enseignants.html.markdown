@@ -1,5 +1,6 @@
 ---
 title: Liste des enseignants
+meta_description: "Liste des enseignants et traducteurs du CETL par combinaison linguistique : ateliers vers le français et depuis le français."
 ---
 
 Toutes les informations concernant la plupart des traducteurs de cette liste, notamment les auteurs qu’ils traduisent, peuvent se trouver sur le site de l’ATLF (Association des traducteurs littéraires de France) ([www.ATLF.org](http://www.ATLF.org))

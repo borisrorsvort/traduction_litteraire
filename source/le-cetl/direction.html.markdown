@@ -2,6 +2,7 @@
 title: Direction
 illu: "wuilmart"
 sidebar: "direction"
+meta_description: "Françoise Wuilmart, directrice du CETL : parcours, titres, fonctions et traductions de l’allemand, notamment du philosophe Ernst Bloch."
 ---
 
 ## FRANÇOISE WUILMART

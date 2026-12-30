@@ -1,5 +1,6 @@
 ---
 title: Fonctionnement et inscription
+meta_description: "Fonctionnement de la formation à la carte du CETL : deux niveaux d’exercices de traduction, début à tout moment de l’année et modalités d’inscription."
 ---
 
 Il s’agit d’une formation «&nbsp;à la carte&nbsp;» qui vous permet de démarrer quand vous le souhaitez dans l’année civile. Le cycle comprend deux «&nbsp;années&nbsp;» mais attention: ici «&nbsp;année&nbsp;» ne signifie pas «&nbsp;douze mois&nbsp;» mais correspond à un niveau (premier et deuxième niveau).  Chaque niveau propose un nombre d’exercices tournant autour de 10 et comportant chacun de 5 à 8 pages, selon la difficulté (les textes de prose difficile ou de poésie seront plus courts, ceux de théâtre plus longs). Chaque niveau peut être bouclé sur la durée de votre choix; aucun délai n’est imposé dans cette formation, l’étudiant y travaille à son rythme.

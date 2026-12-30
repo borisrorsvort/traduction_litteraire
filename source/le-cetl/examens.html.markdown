@@ -1,6 +1,7 @@
 ---
 title: Examens
 illu: 'soutenance-seneffe'
+meta_description: "Examens du CETL : examen de passage après le premier niveau, examen final du second niveau et conditions pour rédiger le mémoire."
 ---
 
 Un examen de passage a lieu dès la fin du premier niveau. L’étudiant n’aura accès au second niveau que s’il obtient au moins 12/20.

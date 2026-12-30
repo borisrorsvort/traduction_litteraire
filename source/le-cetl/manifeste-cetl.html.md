@@ -1,5 +1,6 @@
 ---
 title: Le manifeste du CETL
+meta_description: "Le manifeste du CETL : pourquoi et comment le Centre Européen de Traduction Littéraire a été créé, au service du dialogue interculturel en Europe."
 ---
 
 ## La traduction littéraire&nbsp;: qualité et formation.

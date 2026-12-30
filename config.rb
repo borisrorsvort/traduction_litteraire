@@ -15,7 +15,7 @@ page '/*.txt', layout: false
 # activate :livereload
 
 # Use Search Engine Sitemap
-set :url_root, "http://www.traduction-litteraire.com"
+set :url_root, "https://www.traduction-litteraire.com"
 activate :search_engine_sitemap
 
 # --------------------------------------------------------------------------------------------------

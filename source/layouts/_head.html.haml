@@ -13,6 +13,28 @@
     -# Standard viewport tag to set the viewport to the device's width,
     %meta{content: "width=device-width, initial-scale=1", name: "viewport"}
 
+    -# Structured data (Organization)
+    %script{type: "application/ld+json"}
+      :plain
+        {
+          "@context": "https://schema.org",
+          "@type": "EducationalOrganization",
+          "@id": "https://www.traduction-litteraire.com/#organization",
+          "name": "Centre européen de traduction littéraire",
+          "alternateName": "CETL",
+          "url": "https://www.traduction-litteraire.com/",
+          "description": "Centre de formation postuniversitaire axé sur la pratique de la traduction littéraire, avec le soutien de la Communauté française de Belgique et de la Commission communautaire française.",
+          "founder": {
+            "@type": "Person",
+            "name": "Françoise Wuilmart",
+            "url": "https://www.traduction-litteraire.com/le-cetl/direction"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "BE"
+          }
+        }
+
     -# Stylesheets
     = stylesheet_link_tag 'styles'
 
